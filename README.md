@@ -1,21 +1,25 @@
 # Retail SQL Data Analysis Case Study
 
 ## Overview
-This project analyzes retail transaction data using SQL to answer real business questions related to sales, returns, customers, and store performance.
+This project analyzes a relational retail dataset using SQL to answer practical business questions related to sales performance, returns, customer behavior, and store-level insights.
+
+The objective of the analysis was to work with multiple related tables and derive meaningful insights from raw transactional data through structured SQL analysis.
 
 ## Dataset
-- Customer information
-- Transaction-level sales data
-- Product category hierarchy
+The dataset consists of three related tables:
+- Customer information (demographics and identifiers)
+- Transaction-level sales and returns data
+- Product category and sub-category hierarchy
 
 ## Key Analysis
-- Sales vs returns percentage
-- Top-performing product categories
-- Store-type performance analysis
-- Customer segmentation by age and transactions
+- Sales vs returns percentage analysis  
+- Identification of top-performing product categories and sub-categories  
+- Store-type performance comparison  
+- Customer analysis based on age groups and transaction behavior  
+- Time-based analysis using recent transaction windows  
 
 ## Tools Used
 - SQL
 
 ## Outcome
-Derived actionable business insights from raw retail data using joins, aggregations, CTEs, and date-based logic.
+Derived actionable business insights from raw retail data by applying joins, aggregations, common table expressions (CTEs), and date-based logic, reflecting real-world analytical problem-solving.
